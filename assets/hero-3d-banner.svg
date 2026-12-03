@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="268" viewBox="0 0 880 268" role="img" aria-label="Jatin Patil — 3D Animated Futuristic Cyberpunk Header">
+  <defs>
+    <linearGradient id="sky_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030711"/>
+      <stop offset="42%" stop-color="#071630"/>
+      <stop offset="76%" stop-color="#0B1F4D"/>
+      <stop offset="100%" stop-color="#190C36"/>
+    </linearGradient>
+    <linearGradient id="floor_fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="28%" stop-color="#0052CC" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050B14" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="hgrid_grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.15"/>
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="horizon_beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050B14" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#050B14" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="border_grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#0077FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="title_grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0F7FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+    <radialGradient id="nebula_c" cx="24%" cy="32%" r="44%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula_p" cx="78%" cy="34%" r="46%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="horizon_glow" cx="50%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#0077FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan_sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neon_glow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft_glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="hero_clip">
+      <rect x="3" y="3" width="874" height="262" rx="18"/>
+    </clipPath>
+    <!-- 3D Orbital Paths for Data Nodes -->
+    <path id="orbit_l1" d="M 60,118 A 56,19 -18 1,0 172,118 A 56,19 -18 1,0 60,118 Z"/>
+    <path id="orbit_l2" d="M 66,118 A 50,16 24 1,1 166,118 A 50,16 24 1,1 66,118 Z"/>
+    <path id="orbit_r1" d="M 708,118 A 56,19 18 1,1 820,118 A 56,19 18 1,1 708,118 Z"/>
+    <path id="orbit_r2" d="M 714,118 A 50,16 -24 1,0 814,118 A 50,16 -24 1,0 714,118 Z"/>
+  </defs>
+
+  <style>
+    .title-main { font: 800 58px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 5px; }
+    .title-d1   { font: 800 58px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 5px; fill: #004E8A; opacity: 0.72; }
+    .title-d2   { font: 800 58px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 5px; fill: #3B0764; opacity: 0.55; }
+    .sub-pill   { font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #CFFAFE; letter-spacing: 2.6px; }
+    .sub-sep    { fill: #00E5FF; font-weight: 700; }
+    .hud-tag    { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #67E8F9; letter-spacing: 1.2px; opacity: 0.8; }
+    .hud-tag-r  { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #C4B5FD; letter-spacing: 1.2px; opacity: 0.8; }
+    .float-l    { animation: h_float_l 5.2s ease-in-out infinite; }
+    .float-r    { animation: h_float_r 5.8s ease-in-out infinite; }
+    .pulse      { animation: h_pulse 2.2s ease-in-out infinite; }
+    .sweep      { animation: h_sweep 7s ease-in-out infinite; }
+    @keyframes h_float_l { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes h_float_r { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
+    @keyframes h_pulse   { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes h_sweep   { 0% { transform: translateX(-280px); } 55%, 100% { transform: translateX(1080px); } }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="878" height="266" rx="20" fill="#02050C"/>
+
+  <g clip-path="url(#hero_clip)">
+    <!-- Sky & Ambient 3D Nebulas -->
+    <rect x="3" y="3" width="874" height="262" fill="url(#sky_bg)"/>
+    <rect x="3" y="3" width="874" height="262" fill="url(#nebula_c)"/>
+    <rect x="3" y="3" width="874" height="262" fill="url(#nebula_p)"/>
+    <rect x="3" y="3" width="874" height="262" fill="url(#horizon_glow)"/>
+
+    <!-- Floating 3D Depth Starfield Particles -->
+    <circle cx="68" cy="52" r="1.8" fill="#00E5FF">
+      <animate attributeName="cy" values="52;38;52" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="184" cy="42" r="1.4" fill="#38BDF8">
+      <animate attributeName="cy" values="42;28;42" dur="5.1s" begin="-1.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="5.1s" begin="-1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="248" cy="76" r="2.0" fill="#00E5FF">
+      <animate attributeName="cy" values="76;62;76" dur="4.8s" begin="-2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.8s" begin="-2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="315" cy="34" r="1.3" fill="#A78BFA">
+      <animate attributeName="cy" values="34;20;34" dur="6.0s" begin="-0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="6.0s" begin="-0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="565" cy="38" r="1.5" fill="#00E5FF">
+      <animate attributeName="cy" values="38;24;38" dur="5.4s" begin="-1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="5.4s" begin="-1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="636" cy="72" r="2.1" fill="#A78BFA">
+      <animate attributeName="cy" values="72;58;72" dur="4.6s" begin="-0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" begin="-0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="706" cy="44" r="1.4" fill="#38BDF8">
+      <animate attributeName="cy" values="44;30;44" dur="5.8s" begin="-2.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="5.8s" begin="-2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="818" cy="56" r="1.8" fill="#8B5CF6">
+      <animate attributeName="cy" values="56;42;56" dur="4.3s" begin="-1.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.3s" begin="-1.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="210" cy="128" r="1.5" fill="#00E5FF">
+      <animate attributeName="cy" values="128;114;128" dur="3.9s" begin="-0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.9s" begin="-0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="672" cy="132" r="1.6" fill="#C084FC">
+      <animate attributeName="cy" values="132;118;132" dur="4.4s" begin="-1.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.4s" begin="-1.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="158" cy="188" r="1.4" fill="#38BDF8">
+      <animate attributeName="cy" values="188;174;188" dur="5.0s" begin="-2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="5.0s" begin="-2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="724" cy="186" r="1.5" fill="#00E5FF">
+      <animate attributeName="cy" values="186;172;186" dur="4.7s" begin="-0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.7s" begin="-0.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- 3D Perspective Cyberpunk Floor Plane -->
+    <rect x="0" y="166.0" width="880" height="102.0" fill="url(#floor_fade)"/>
+    <!-- Perspective Longitudinal Rays -->
+    <line x1="407.4" y1="170.1" x2="-374.0" y2="268" stroke="#7C3AED" stroke-opacity="0.15" stroke-width="1"/>
+    <line x1="410.4" y1="170.1" x2="-300.0" y2="268" stroke="#7C3AED" stroke-opacity="0.19" stroke-width="1"/>
+    <line x1="413.4" y1="170.1" x2="-226.0" y2="268" stroke="#7C3AED" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="416.3" y1="170.1" x2="-152.0" y2="268" stroke="#0077FF" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="419.3" y1="170.1" x2="-78.0" y2="268" stroke="#0077FF" stroke-opacity="0.30" stroke-width="1"/>
+    <line x1="422.2" y1="170.1" x2="-4.0" y2="268" stroke="#0077FF" stroke-opacity="0.33" stroke-width="1"/>
+    <line x1="425.2" y1="170.1" x2="70.0" y2="268" stroke="#0077FF" stroke-opacity="0.37" stroke-width="1"/>
+    <line x1="428.2" y1="170.1" x2="144.0" y2="268" stroke="#00E5FF" stroke-opacity="0.41" stroke-width="1"/>
+    <line x1="431.1" y1="170.1" x2="218.0" y2="268" stroke="#00E5FF" stroke-opacity="0.44" stroke-width="1"/>
+    <line x1="434.1" y1="170.1" x2="292.0" y2="268" stroke="#00E5FF" stroke-opacity="0.48" stroke-width="1"/>
+    <line x1="437.0" y1="170.1" x2="366.0" y2="268" stroke="#00E5FF" stroke-opacity="0.51" stroke-width="1"/>
+    <line x1="440.0" y1="170.1" x2="440.0" y2="268" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1"/>
+    <line x1="443.0" y1="170.1" x2="514.0" y2="268" stroke="#00E5FF" stroke-opacity="0.51" stroke-width="1"/>
+    <line x1="445.9" y1="170.1" x2="588.0" y2="268" stroke="#00E5FF" stroke-opacity="0.48" stroke-width="1"/>
+    <line x1="448.9" y1="170.1" x2="662.0" y2="268" stroke="#00E5FF" stroke-opacity="0.44" stroke-width="1"/>
+    <line x1="451.8" y1="170.1" x2="736.0" y2="268" stroke="#00E5FF" stroke-opacity="0.41" stroke-width="1"/>
+    <line x1="454.8" y1="170.1" x2="810.0" y2="268" stroke="#0077FF" stroke-opacity="0.37" stroke-width="1"/>
+    <line x1="457.8" y1="170.1" x2="884.0" y2="268" stroke="#0077FF" stroke-opacity="0.33" stroke-width="1"/>
+    <line x1="460.7" y1="170.1" x2="958.0" y2="268" stroke="#0077FF" stroke-opacity="0.30" stroke-width="1"/>
+    <line x1="463.7" y1="170.1" x2="1032.0" y2="268" stroke="#0077FF" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="466.6" y1="170.1" x2="1106.0" y2="268" stroke="#7C3AED" stroke-opacity="0.23" stroke-width="1"/>
+    <line x1="469.6" y1="170.1" x2="1180.0" y2="268" stroke="#7C3AED" stroke-opacity="0.19" stroke-width="1"/>
+    <line x1="472.6" y1="170.1" x2="1254.0" y2="268" stroke="#7C3AED" stroke-opacity="0.15" stroke-width="1"/>
+    <!-- Approaching Animated Horizontal 3D Grid Lines -->
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-0.000s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-0.000s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-0.000s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-0.356s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-0.356s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-0.356s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-0.711s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-0.711s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-0.711s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-1.067s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-1.067s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-1.067s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-1.422s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-1.422s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-1.422s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-1.778s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-1.778s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-1.778s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-2.133s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-2.133s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-2.133s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-2.489s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-2.489s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-2.489s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="166.0" x2="880" y2="166.0" stroke="url(#hgrid_grad)" stroke-width="1.1">
+      <animate attributeName="y1" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-2.844s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="166.0;166.2;166.8;168.0;169.9;172.6;176.2;180.6;186.0;192.4;199.8;208.3;217.9;228.6;240.5;253.6;268.0" dur="3.2s" begin="-2.844s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.00;0.04;0.08;0.12;0.17;0.22;0.28;0.33;0.38;0.44;0.50;0.55;0.61;0.67;0.73;0.75;0.75" dur="3.2s" begin="-2.844s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Glowing Neon Horizon Beam -->
+    <rect x="20" y="164.8" width="840" height="2.4" fill="url(#horizon_beam)" filter="url(#soft_glow)"/>
+
+    <!-- LEFT 3D FLOATING HOLOGRAM: Rotating Wireframe 3D Cube + Dual Tilted Orbital Rings -->
+    <g class="float-l">
+      <ellipse cx="116" cy="118" rx="56" ry="19" transform="rotate(-18 116 118)" fill="none" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.1" stroke-dasharray="5 3"/>
+      <ellipse cx="116" cy="118" rx="50" ry="16" transform="rotate(24 116 118)" fill="none" stroke="#0077FF" stroke-opacity="0.45" stroke-width="1"/>
+      <path d="M90.8,97.4L100.8,81.4 M81.7,145.6L92.5,122.4 M148.0,112.0L146.9,93.2 M132.9,158.7L134.5,133.2 M90.8,97.4L81.7,145.6 M100.8,81.4L92.5,122.4 M148.0,112.0L132.9,158.7 M146.9,93.2L134.5,133.2 M90.8,97.4L148.0,112.0 M100.8,81.4L146.9,93.2 M81.7,145.6L132.9,158.7 M92.5,122.4L134.5,133.2" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-linejoin="round" filter="url(#soft_glow)">
+        <animate attributeName="d" values="M90.8,97.4L100.8,81.4 M81.7,145.6L92.5,122.4 M148.0,112.0L146.9,93.2 M132.9,158.7L134.5,133.2 M90.8,97.4L81.7,145.6 M100.8,81.4L92.5,122.4 M148.0,112.0L132.9,158.7 M146.9,93.2L134.5,133.2 M90.8,97.4L148.0,112.0 M100.8,81.4L146.9,93.2 M81.7,145.6L132.9,158.7 M92.5,122.4L134.5,133.2;M85.8,94.9L108.5,80.4 M78.3,140.3L100.0,119.8 M138.8,115.4L152.7,96.4 M124.6,160.9L139.5,136.0 M85.8,94.9L78.3,140.3 M108.5,80.4L100.0,119.8 M138.8,115.4L124.6,160.9 M152.7,96.4L139.5,136.0 M85.8,94.9L138.8,115.4 M108.5,80.4L152.7,96.4 M78.3,140.3L124.6,160.9 M100.0,119.8L139.5,136.0;M83.8,91.5L116.9,80.0 M77.5,134.3L108.1,118.1 M127.7,117.9L156.6,100.8 M115.0,161.6L142.6,139.8 M83.8,91.5L77.5,134.3 M116.9,80.0L108.1,118.1 M127.7,117.9L115.0,161.6 M156.6,100.8L142.6,139.8 M83.8,91.5L127.7,117.9 M116.9,80.0L156.6,100.8 M77.5,134.3L115.0,161.6 M108.1,118.1L142.6,139.8;M84.7,87.6L125.5,80.7 M79.2,128.2L116.1,117.6 M115.8,118.6L158.1,106.4 M105.2,160.4L143.4,144.6 M84.7,87.6L79.2,128.2 M125.5,80.7L116.1,117.6 M115.8,118.6L105.2,160.4 M158.1,106.4L143.4,144.6 M84.7,87.6L115.8,118.6 M125.5,80.7L158.1,106.4 M79.2,128.2L105.2,160.4 M116.1,117.6L143.4,144.6;M88.1,83.7L134.0,82.6 M82.9,122.6L123.7,118.7 M104.6,117.0L156.7,112.3 M96.0,157.3L141.9,149.8 M88.1,83.7L82.9,122.6 M134.0,82.6L123.7,118.7 M104.6,117.0L96.0,157.3 M156.7,112.3L141.9,149.8 M88.1,83.7L104.6,117.0 M134.0,82.6L156.7,112.3 M82.9,122.6L96.0,157.3 M123.7,118.7L141.9,149.8;M93.7,80.4L141.8,85.9 M88.1,118.1L130.6,121.5 M95.0,113.0L152.6,117.8 M88.3,152.4L137.9,154.8 M93.7,80.4L88.1,118.1 M141.8,85.9L130.6,121.5 M95.0,113.0L88.3,152.4 M152.6,117.8L137.9,154.8 M93.7,80.4L95.0,113.0 M141.8,85.9L152.6,117.8 M88.1,118.1L88.3,152.4 M130.6,121.5L137.9,154.8;M100.7,78.2L148.5,90.4 M94.5,115.2L136.2,125.9 M88.0,107.2L145.7,121.9 M82.6,146.3L131.7,158.9 M100.7,78.2L94.5,115.2 M148.5,90.4L136.2,125.9 M88.0,107.2L82.6,146.3 M145.7,121.9L131.7,158.9 M100.7,78.2L88.0,107.2 M148.5,90.4L145.7,121.9 M94.5,115.2L82.6,146.3 M136.2,125.9L131.7,158.9;M108.7,77.5L153.6,95.8 M101.5,114.1L140.4,131.5 M84.0,100.3L136.8,123.6 M79.2,139.8L123.8,161.5 M108.7,77.5L101.5,114.1 M153.6,95.8L140.4,131.5 M84.0,100.3L79.2,139.8 M136.8,123.6L123.8,161.5 M108.7,77.5L84.0,100.3 M153.6,95.8L136.8,123.6 M101.5,114.1L79.2,139.8 M140.4,131.5L123.8,161.5;M117.2,78.3L156.9,101.3 M108.9,114.9L142.9,138.0 M83.0,93.5L126.5,122.6 M78.1,133.5L114.7,162.0 M117.2,78.3L108.9,114.9 M156.9,101.3L142.9,138.0 M83.0,93.5L78.1,133.5 M126.5,122.6L114.7,162.0 M117.2,78.3L83.0,93.5 M156.9,101.3L126.5,122.6 M108.9,114.9L78.1,133.5 M142.9,138.0L114.7,162.0;M125.5,80.7L158.1,106.4 M116.1,117.6L143.4,144.6 M84.7,87.6L115.8,118.6 M79.2,128.2L105.2,160.4 M125.5,80.7L116.1,117.6 M158.1,106.4L143.4,144.6 M84.7,87.6L79.2,128.2 M115.8,118.6L105.2,160.4 M125.5,80.7L84.7,87.6 M158.1,106.4L115.8,118.6 M116.1,117.6L79.2,128.2 M143.4,144.6L105.2,160.4;M133.5,84.3L157.0,110.2 M122.9,121.9L142.0,150.7 M88.6,83.5L105.8,112.3 M82.2,124.4L96.0,156.7 M133.5,84.3L122.9,121.9 M157.0,110.2L142.0,150.7 M88.6,83.5L82.2,124.4 M105.8,112.3L96.0,156.7 M133.5,84.3L88.6,83.5 M157.0,110.2L105.8,112.3 M122.9,121.9L82.2,124.4 M142.0,150.7L96.0,156.7;M140.6,88.6L153.6,112.2 M129.1,127.2L138.4,155.6 M94.2,81.4L97.2,104.8 M86.8,122.5L87.9,151.5 M140.6,88.6L129.1,127.2 M153.6,112.2L138.4,155.6 M94.2,81.4L86.8,122.5 M97.2,104.8L87.9,151.5 M140.6,88.6L94.2,81.4 M153.6,112.2L97.2,104.8 M129.1,127.2L86.8,122.5 M138.4,155.6L87.9,151.5;M146.9,93.2L148.0,112.0 M134.5,133.2L132.9,158.7 M100.8,81.4L90.8,97.4 M92.5,122.4L81.7,145.6 M146.9,93.2L134.5,133.2 M148.0,112.0L132.9,158.7 M100.8,81.4L92.5,122.4 M90.8,97.4L81.7,145.6 M146.9,93.2L100.8,81.4 M148.0,112.0L90.8,97.4 M134.5,133.2L92.5,122.4 M132.9,158.7L81.7,145.6;M151.9,97.3L140.2,109.6 M138.9,139.1L125.4,159.6 M108.1,83.0L87.0,91.3 M98.9,123.9L77.7,140.0 M151.9,97.3L138.9,139.1 M140.2,109.6L125.4,159.6 M108.1,83.0L98.9,123.9 M87.0,91.3L77.7,140.0 M151.9,97.3L108.1,83.0 M140.2,109.6L87.0,91.3 M138.9,139.1L98.9,123.9 M125.4,159.6L77.7,140.0;M155.5,100.7L130.7,105.6 M142.0,144.6L116.3,158.2 M115.7,85.8L85.8,87.1 M105.8,126.6L76.2,135.4 M155.5,100.7L142.0,144.6 M130.7,105.6L116.3,158.2 M115.7,85.8L105.8,126.6 M85.8,87.1L76.2,135.4 M155.5,100.7L115.7,85.8 M130.7,105.6L85.8,87.1 M142.0,144.6L105.8,126.6 M116.3,158.2L76.2,135.4;M157.5,103.0L120.4,100.7 M143.5,149.1L106.5,155.2 M123.4,89.0L86.8,84.9 M113.0,129.9L77.0,132.1 M157.5,103.0L143.5,149.1 M120.4,100.7L106.5,155.2 M123.4,89.0L113.0,129.9 M86.8,84.9L77.0,132.1 M157.5,103.0L123.4,89.0 M120.4,100.7L86.8,84.9 M143.5,149.1L113.0,129.9 M106.5,155.2L77.0,132.1;M157.3,104.0L110.2,95.9 M142.9,152.6L96.8,151.1 M131.0,92.3L89.8,84.4 M120.1,133.4L79.8,130.2 M157.3,104.0L142.9,152.6 M110.2,95.9L96.8,151.1 M131.0,92.3L120.1,133.4 M89.8,84.4L79.8,130.2 M157.3,104.0L131.0,92.3 M110.2,95.9L89.8,84.4 M142.9,152.6L120.1,133.4 M96.8,151.1L79.8,130.2;M154.8,104.0L101.0,91.9 M140.0,154.8L88.1,146.7 M138.2,95.1L94.5,85.0 M126.9,136.9L84.4,129.4 M154.8,104.0L140.0,154.8 M101.0,91.9L88.1,146.7 M138.2,95.1L126.9,136.9 M94.5,85.0L84.4,129.4 M154.8,104.0L138.2,95.1 M101.0,91.9L94.5,85.0 M140.0,154.8L126.9,136.9 M88.1,146.7L84.4,129.4;M149.5,103.3L93.6,89.0 M134.6,156.1L81.4,142.5 M144.9,97.5L100.4,86.1 M133.1,140.1L90.4,129.2 M149.5,103.3L134.6,156.1 M93.6,89.0L81.4,142.5 M144.9,97.5L133.1,140.1 M100.4,86.1L90.4,129.2 M149.5,103.3L144.9,97.5 M93.6,89.0L100.4,86.1 M134.6,156.1L133.1,140.1 M81.4,142.5L90.4,129.2;M141.7,102.3L88.7,87.1 M126.7,156.6L77.2,138.8 M150.7,99.4L107.5,87.3 M138.2,143.2L97.4,129.4 M141.7,102.3L126.7,156.6 M88.7,87.1L77.2,138.8 M150.7,99.4L138.2,143.2 M107.5,87.3L97.4,129.4 M141.7,102.3L150.7,99.4 M88.7,87.1L107.5,87.3 M126.7,156.6L138.2,143.2 M77.2,138.8L97.4,129.4;M131.7,101.4L86.4,85.9 M117.0,156.3L75.8,135.4 M155.1,101.1L115.2,88.2 M141.9,146.1L105.0,129.6 M131.7,101.4L117.0,156.3 M86.4,85.9L75.8,135.4 M155.1,101.1L141.9,146.1 M115.2,88.2L105.0,129.6 M131.7,101.4L155.1,101.1 M86.4,85.9L115.2,88.2 M117.0,156.3L141.9,146.1 M75.8,135.4L105.0,129.6;M120.4,100.7L86.8,84.9 M106.5,155.2L77.0,132.1 M157.5,103.0L123.4,89.0 M143.5,149.1L113.0,129.9 M120.4,100.7L106.5,155.2 M86.8,84.9L77.0,132.1 M157.5,103.0L143.5,149.1 M123.4,89.0L113.0,129.9 M120.4,100.7L157.5,103.0 M86.8,84.9L123.4,89.0 M106.5,155.2L143.5,149.1 M77.0,132.1L113.0,129.9;M109.0,100.1L89.6,83.9 M96.4,153.2L80.5,128.9 M157.4,105.4L131.7,89.9 M142.6,152.3L120.8,130.4 M109.0,100.1L96.4,153.2 M89.6,83.9L80.5,128.9 M157.4,105.4L142.6,152.3 M131.7,89.9L120.8,130.4 M109.0,100.1L157.4,105.4 M89.6,83.9L131.7,89.9 M96.4,153.2L142.6,152.3 M80.5,128.9L120.8,130.4;M98.8,99.1L94.4,82.7 M87.9,150.0L85.8,125.5 M154.2,108.4L139.7,91.1 M139.0,155.7L128.2,131.4 M98.8,99.1L87.9,150.0 M94.4,82.7L85.8,125.5 M154.2,108.4L139.0,155.7 M139.7,91.1L128.2,131.4 M98.8,99.1L154.2,108.4 M94.4,82.7L139.7,91.1 M87.9,150.0L139.0,155.7 M85.8,125.5L128.2,131.4;M90.8,97.4L100.8,81.4 M81.7,145.6L92.5,122.4 M148.0,112.0L146.9,93.2 M132.9,158.7L134.5,133.2 M90.8,97.4L81.7,145.6 M100.8,81.4L92.5,122.4 M148.0,112.0L132.9,158.7 M146.9,93.2L134.5,133.2 M90.8,97.4L148.0,112.0 M100.8,81.4L146.9,93.2 M81.7,145.6L132.9,158.7 M92.5,122.4L134.5,133.2" dur="9s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3.4" fill="#00E5FF" filter="url(#soft_glow)">
+        <animateMotion dur="4.2s" repeatCount="indefinite">
+          <mpath href="#orbit_l1" xlink:href="#orbit_l1"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.6" fill="#38BDF8">
+        <animateMotion dur="5.6s" repeatCount="indefinite">
+          <mpath href="#orbit_l2" xlink:href="#orbit_l2"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- RIGHT 3D FLOATING HOLOGRAM: Counter-Rotating 3D Octahedron + Dual Tilted Orbital Rings -->
+    <g class="float-r">
+      <ellipse cx="764" cy="118" rx="56" ry="19" transform="rotate(18 764 118)" fill="none" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1.1" stroke-dasharray="5 3"/>
+      <ellipse cx="764" cy="118" rx="50" ry="16" transform="rotate(-24 764 118)" fill="none" stroke="#00E5FF" stroke-opacity="0.38" stroke-width="1"/>
+      <path d="M797.2,110.6L769.5,142.8 M797.2,110.6L757.4,88.3 M797.2,110.6L760.2,100.9 M797.2,110.6L768.9,140.1 M730.8,125.4L769.5,142.8 M730.8,125.4L757.4,88.3 M730.8,125.4L760.2,100.9 M730.8,125.4L768.9,140.1 M769.5,142.8L760.2,100.9 M760.2,100.9L757.4,88.3 M757.4,88.3L768.9,140.1 M768.9,140.1L769.5,142.8" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-linejoin="round" filter="url(#soft_glow)">
+        <animate attributeName="d" values="M797.2,110.6L769.5,142.8 M797.2,110.6L757.4,88.3 M797.2,110.6L760.2,100.9 M797.2,110.6L768.9,140.1 M730.8,125.4L769.5,142.8 M730.8,125.4L757.4,88.3 M730.8,125.4L760.2,100.9 M730.8,125.4L768.9,140.1 M769.5,142.8L760.2,100.9 M760.2,100.9L757.4,88.3 M757.4,88.3L768.9,140.1 M768.9,140.1L769.5,142.8;M794.0,106.3L769.6,142.9 M794.0,106.3L757.3,88.2 M794.0,106.3L752.7,103.3 M794.0,106.3L778.5,136.8 M732.0,130.5L769.6,142.9 M732.0,130.5L757.3,88.2 M732.0,130.5L752.7,103.3 M732.0,130.5L778.5,136.8 M769.6,142.9L752.7,103.3 M752.7,103.3L757.3,88.2 M757.3,88.2L778.5,136.8 M778.5,136.8L769.6,142.9;M789.1,103.3L769.7,143.4 M789.1,103.3L757.3,87.8 M789.1,103.3L745.8,106.9 M789.1,103.3L786.7,131.8 M735.5,134.7L769.7,143.4 M735.5,134.7L757.3,87.8 M735.5,134.7L745.8,106.9 M735.5,134.7L786.7,131.8 M769.7,143.4L745.8,106.9 M745.8,106.9L757.3,87.8 M757.3,87.8L786.7,131.8 M786.7,131.8L769.7,143.4;M782.9,101.9L769.8,144.1 M782.9,101.9L757.1,87.3 M782.9,101.9L740.0,111.5 M782.9,101.9L792.9,125.9 M741.2,137.4L769.8,144.1 M741.2,137.4L757.1,87.3 M741.2,137.4L740.0,111.5 M741.2,137.4L792.9,125.9 M769.8,144.1L740.0,111.5 M740.0,111.5L757.1,87.3 M757.1,87.3L792.9,125.9 M792.9,125.9L769.8,144.1;M776.0,102.1L770.0,144.9 M776.0,102.1L757.0,86.7 M776.0,102.1L735.4,116.4 M776.0,102.1L796.8,119.8 M748.8,138.1L770.0,144.9 M748.8,138.1L757.0,86.7 M748.8,138.1L735.4,116.4 M748.8,138.1L796.8,119.8 M770.0,144.9L735.4,116.4 M735.4,116.4L757.0,86.7 M757.0,86.7L796.8,119.8 M796.8,119.8L770.0,144.9;M768.8,103.8L770.2,145.9 M768.8,103.8L756.9,86.0 M768.8,103.8L732.2,121.3 M768.8,103.8L798.1,114.5 M757.7,136.5L770.2,145.9 M757.7,136.5L756.9,86.0 M757.7,136.5L732.2,121.3 M757.7,136.5L798.1,114.5 M770.2,145.9L732.2,121.3 M732.2,121.3L756.9,86.0 M756.9,86.0L798.1,114.5 M798.1,114.5L770.2,145.9;M761.5,106.7L770.4,146.8 M761.5,106.7L756.7,85.5 M761.5,106.7L730.8,125.4 M761.5,106.7L797.2,110.6 M767.4,133.1L770.4,146.8 M767.4,133.1L756.7,85.5 M767.4,133.1L730.8,125.4 M767.4,133.1L797.2,110.6 M770.4,146.8L730.8,125.4 M730.8,125.4L756.7,85.5 M756.7,85.5L797.2,110.6 M797.2,110.6L770.4,146.8;M754.4,110.2L770.6,147.7 M754.4,110.2L756.6,85.0 M754.4,110.2L731.4,128.4 M754.4,110.2L794.3,108.3 M776.8,128.3L770.6,147.7 M776.8,128.3L756.6,85.0 M776.8,128.3L731.4,128.4 M776.8,128.3L794.3,108.3 M770.6,147.7L731.4,128.4 M731.4,128.4L756.6,85.0 M756.6,85.0L794.3,108.3 M794.3,108.3L770.6,147.7;M747.7,114.0L770.8,148.4 M747.7,114.0L756.6,84.7 M747.7,114.0L734.1,130.1 M747.7,114.0L789.8,107.6 M785.1,123.2L770.8,148.4 M785.1,123.2L756.6,84.7 M785.1,123.2L734.1,130.1 M785.1,123.2L789.8,107.6 M770.8,148.4L734.1,130.1 M734.1,130.1L756.6,84.7 M756.6,84.7L789.8,107.6 M789.8,107.6L770.8,148.4;M741.6,117.6L770.9,149.0 M741.6,117.6L756.5,84.6 M741.6,117.6L739.2,130.2 M741.6,117.6L784.1,108.1 M791.7,118.5L770.9,149.0 M791.7,118.5L756.5,84.6 M791.7,118.5L739.2,130.2 M791.7,118.5L784.1,108.1 M770.9,149.0L739.2,130.2 M739.2,130.2L756.5,84.6 M756.5,84.6L784.1,108.1 M784.1,108.1L770.9,149.0;M736.6,120.8L771.0,149.4 M736.6,120.8L756.5,84.5 M736.6,120.8L746.4,129.1 M736.6,120.8L777.5,109.4 M795.9,114.8L771.0,149.4 M795.9,114.8L756.5,84.5 M795.9,114.8L746.4,129.1 M795.9,114.8L777.5,109.4 M771.0,149.4L746.4,129.1 M746.4,129.1L756.5,84.5 M756.5,84.5L777.5,109.4 M777.5,109.4L771.0,149.4;M732.8,123.4L771.1,149.7 M732.8,123.4L756.5,84.4 M732.8,123.4L755.5,127.3 M732.8,123.4L770.3,111.1 M797.7,112.2L771.1,149.7 M797.7,112.2L756.5,84.4 M797.7,112.2L755.5,127.3 M797.7,112.2L770.3,111.1 M771.1,149.7L755.5,127.3 M755.5,127.3L756.5,84.4 M756.5,84.4L770.3,111.1 M770.3,111.1L771.1,149.7;M730.8,125.4L771.1,149.8 M730.8,125.4L756.5,84.4 M730.8,125.4L765.6,125.0 M730.8,125.4L762.8,112.8 M797.2,110.6L771.1,149.8 M797.2,110.6L756.5,84.4 M797.2,110.6L765.6,125.0 M797.2,110.6L762.8,112.8 M771.1,149.8L765.6,125.0 M765.6,125.0L756.5,84.4 M756.5,84.4L762.8,112.8 M762.8,112.8L771.1,149.8;M731.0,127.1L771.1,149.7 M731.0,127.1L756.5,84.4 M731.0,127.1L775.6,122.8 M731.0,127.1L755.3,114.5 M794.5,109.6L771.1,149.7 M794.5,109.6L756.5,84.4 M794.5,109.6L775.6,122.8 M794.5,109.6L755.3,114.5 M771.1,149.7L775.6,122.8 M775.6,122.8L756.5,84.4 M756.5,84.4L755.3,114.5 M755.3,114.5L771.1,149.7;M733.7,128.7L771.0,149.4 M733.7,128.7L756.5,84.5 M733.7,128.7L784.6,120.6 M733.7,128.7L748.1,116.0 M790.0,108.8L771.0,149.4 M790.0,108.8L756.5,84.5 M790.0,108.8L784.6,120.6 M790.0,108.8L748.1,116.0 M771.0,149.4L784.6,120.6 M784.6,120.6L756.5,84.5 M756.5,84.5L748.1,116.0 M748.1,116.0L771.0,149.4;M739.2,130.2L770.9,149.0 M739.2,130.2L756.5,84.6 M739.2,130.2L791.7,118.5 M739.2,130.2L741.6,117.6 M784.1,108.1L770.9,149.0 M784.1,108.1L756.5,84.6 M784.1,108.1L791.7,118.5 M784.1,108.1L741.6,117.6 M770.9,149.0L791.7,118.5 M791.7,118.5L756.5,84.6 M756.5,84.6L741.6,117.6 M741.6,117.6L770.9,149.0;M747.1,131.7L770.8,148.4 M747.1,131.7L756.6,84.7 M747.1,131.7L796.2,116.2 M747.1,131.7L736.3,119.6 M777.1,107.4L770.8,148.4 M777.1,107.4L756.6,84.7 M777.1,107.4L796.2,116.2 M777.1,107.4L736.3,119.6 M770.8,148.4L796.2,116.2 M796.2,116.2L756.6,84.7 M756.6,84.7L736.3,119.6 M736.3,119.6L770.8,148.4;M756.8,132.8L770.6,147.7 M756.8,132.8L756.6,85.0 M756.8,132.8L798.0,113.6 M756.8,132.8L732.5,122.1 M769.4,106.9L770.6,147.7 M769.4,106.9L756.6,85.0 M769.4,106.9L798.0,113.6 M769.4,106.9L732.5,122.1 M770.6,147.7L798.0,113.6 M798.0,113.6L756.6,85.0 M756.6,85.0L732.5,122.1 M732.5,122.1L770.6,147.7;M767.4,133.1L770.4,146.8 M767.4,133.1L756.7,85.5 M767.4,133.1L797.2,110.6 M767.4,133.1L730.8,125.4 M761.5,106.7L770.4,146.8 M761.5,106.7L756.7,85.5 M761.5,106.7L797.2,110.6 M761.5,106.7L730.8,125.4 M770.4,146.8L797.2,110.6 M797.2,110.6L756.7,85.5 M756.7,85.5L730.8,125.4 M730.8,125.4L770.4,146.8;M777.6,132.1L770.2,145.9 M777.6,132.1L756.9,86.0 M777.6,132.1L794.1,107.4 M777.6,132.1L731.6,129.4 M753.6,107.2L770.2,145.9 M753.6,107.2L756.9,86.0 M753.6,107.2L794.1,107.4 M753.6,107.2L731.6,129.4 M770.2,145.9L794.1,107.4 M794.1,107.4L756.9,86.0 M756.9,86.0L731.6,129.4 M731.6,129.4L770.2,145.9;M786.3,129.7L770.0,144.9 M786.3,129.7L757.0,86.7 M786.3,129.7L789.2,104.4 M786.3,129.7L735.1,133.6 M746.3,108.8L770.0,144.9 M746.3,108.8L757.0,86.7 M746.3,108.8L789.2,104.4 M746.3,108.8L735.1,133.6 M770.0,144.9L789.2,104.4 M789.2,104.4L757.0,86.7 M757.0,86.7L735.1,133.6 M735.1,133.6L770.0,144.9;M792.9,125.9L769.8,144.1 M792.9,125.9L757.1,87.3 M792.9,125.9L782.9,101.9 M792.9,125.9L741.2,137.4 M740.0,111.5L769.8,144.1 M740.0,111.5L757.1,87.3 M740.0,111.5L782.9,101.9 M740.0,111.5L741.2,137.4 M769.8,144.1L782.9,101.9 M782.9,101.9L757.1,87.3 M757.1,87.3L741.2,137.4 M741.2,137.4L769.8,144.1;M796.9,121.0L769.7,143.4 M796.9,121.0L757.3,87.8 M796.9,121.0L775.7,100.3 M796.9,121.0L749.4,140.2 M735.1,115.4L769.7,143.4 M735.1,115.4L757.3,87.8 M735.1,115.4L775.7,100.3 M735.1,115.4L749.4,140.2 M769.7,143.4L775.7,100.3 M775.7,100.3L757.3,87.8 M757.3,87.8L749.4,140.2 M749.4,140.2L769.7,143.4;M798.3,115.7L769.6,142.9 M798.3,115.7L757.3,88.2 M798.3,115.7L768.0,99.9 M798.3,115.7L758.9,141.2 M731.9,120.2L769.6,142.9 M731.9,120.2L757.3,88.2 M731.9,120.2L768.0,99.9 M731.9,120.2L758.9,141.2 M769.6,142.9L768.0,99.9 M768.0,99.9L757.3,88.2 M757.3,88.2L758.9,141.2 M758.9,141.2L769.6,142.9;M797.2,110.6L769.5,142.8 M797.2,110.6L757.4,88.3 M797.2,110.6L760.2,100.9 M797.2,110.6L768.9,140.1 M730.8,125.4L769.5,142.8 M730.8,125.4L757.4,88.3 M730.8,125.4L760.2,100.9 M730.8,125.4L768.9,140.1 M769.5,142.8L760.2,100.9 M760.2,100.9L757.4,88.3 M757.4,88.3L768.9,140.1 M768.9,140.1L769.5,142.8" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3.4" fill="#C084FC" filter="url(#soft_glow)">
+        <animateMotion dur="4.6s" repeatCount="indefinite">
+          <mpath href="#orbit_r1" xlink:href="#orbit_r1"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.6" fill="#00E5FF">
+        <animateMotion dur="6.0s" repeatCount="indefinite">
+          <mpath href="#orbit_r2" xlink:href="#orbit_r2"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- Subtle Holographic Shimmer Sweep -->
+    <polygon points="-160,0 -40,0 70,268 -50,268" fill="url(#scan_sweep)" class="sweep"/>
+
+    <!-- Top Corner HUD Micro Telemetry -->
+    <circle cx="26" cy="24" r="3.5" fill="#00E5FF" class="pulse"/>
+    <text x="38" y="27.5" class="hud-tag">COMMAND CENTER // 3D.HOLO.SYS</text>
+    <text x="854" y="27.5" text-anchor="end" class="hud-tag-r">GITHUB.COM/JATINPATIL45</text>
+
+    <!-- CENTERPIECE: 3D Extruded Glowing Title -->
+    <g>
+      <!-- 3D Depth Extrusion Layers -->
+      <text x="444" y="120" text-anchor="middle" class="title-d2">JATIN PATIL</text>
+      <text x="442" y="117" text-anchor="middle" class="title-d1">JATIN PATIL</text>
+      <!-- Neon Glow Halo -->
+      <text x="440" y="114" text-anchor="middle" class="title-main" fill="#00E5FF" stroke="#00E5FF" stroke-width="2.5" opacity="0.55" filter="url(#neon_glow)">JATIN PATIL</text>
+      <!-- Sharp Foreground Crisp Letterforms -->
+      <text x="440" y="114" text-anchor="middle" class="title-main" fill="url(#title_grad)" stroke="#00E5FF" stroke-width="1.2">JATIN PATIL</text>
+    </g>
+
+    <!-- Seamless Floating Holographic Subtitle Above Unbroken 3D Horizon -->
+    <g>
+      <line x1="186" y1="143" x2="220" y2="143" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="660" y1="143" x2="694" y2="143" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round"/>
+      <text x="440" y="147.5" text-anchor="middle" class="sub-pill" filter="url(#soft_glow)" opacity="0.45">AI  ◈  DATA SCIENCE  ◈  FULL-STACK ENGINEERING</text>
+      <text x="440" y="147.5" text-anchor="middle" class="sub-pill">AI  <tspan class="sub-sep">◈</tspan>  DATA SCIENCE  <tspan class="sub-sep">◈</tspan>  FULL-STACK ENGINEERING</text>
+    </g>
+
+    <!-- Soft Bottom Vignette So 3D Grid Blends Smoothly Into GitHub Dark -->
+    <rect x="0" y="234" width="880" height="34" fill="url(#floor_fade)" opacity="0.65"/>
+  </g>
+
+  <!-- Crisp Outer Neon Border + Chamfered Corner Brackets -->
+  <rect x="3" y="3" width="874" height="262" rx="18" fill="none" stroke="url(#border_grad)" stroke-width="1.5"/>
+  <path d="M22 3 L8 3 Q3 3 3 8 L3 22" fill="none" stroke="#00E5FF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M858 3 L872 3 Q877 3 877 8 L877 22" fill="none" stroke="#A855F7" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 265 L8 265 Q3 265 3 260 L3 246" fill="none" stroke="#0077FF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M858 265 L872 265 Q877 265 877 260 L877 246" fill="none" stroke="#00E5FF" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" role="img" aria-label="Jatin Patil — Futuristic System Profile Panel">
+  <defs>
+    <linearGradient id="ab_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B14"/>
+      <stop offset="50%" stop-color="#081426"/>
+      <stop offset="100%" stop-color="#110E26"/>
+    </linearGradient>
+    <linearGradient id="ab_border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#0077FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ab_term" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#071222"/>
+      <stop offset="100%" stop-color="#040A14"/>
+    </linearGradient>
+    <linearGradient id="ab_card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A182E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#071020" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="ab_orb1" cx="15%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ab_orb2" cx="88%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ab_grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#00E5FF" stroke-opacity="0.05" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="ab_clip">
+      <rect x="3" y="3" width="874" height="298" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .hud-l { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00E5FF; letter-spacing: 1.1px; }
+    .hud-r { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }
+    .t-bar { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
+    .code  { font: 500 11.2px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #CBD5E1; }
+    .kw    { fill: #C084FC; font-weight: 600; }
+    .key   { fill: #38BDF8; }
+    .str   { fill: #67E8F9; }
+    .cmt   { fill: #64748B; }
+    .ctag  { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.9px; }
+    .ctit  { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+    .cbody { font: 400 11.2px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94A3B8; }
+    .pulse { animation: ab_pulse 2.2s ease-in-out infinite; }
+    .blink { animation: ab_blink 1.1s step-end infinite; }
+    @keyframes ab_pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes ab_blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="878" height="302" rx="18" fill="#030712"/>
+
+  <g clip-path="url(#ab_clip)">
+    <rect x="3" y="3" width="874" height="298" fill="url(#ab_bg)"/>
+    <rect x="3" y="3" width="874" height="298" fill="url(#ab_grid)"/>
+    <rect x="3" y="3" width="874" height="298" fill="url(#ab_orb1)"/>
+    <rect x="3" y="3" width="874" height="298" fill="url(#ab_orb2)"/>
+
+    <!-- Top HUD Strip -->
+    <rect x="3" y="3" width="874" height="36" fill="#040A15" fill-opacity="0.76"/>
+    <line x1="3" y1="39" x2="877" y2="39" stroke="url(#ab_border)" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="24" cy="21" r="4" fill="#00E5FF" class="pulse"/>
+    <text x="36" y="24.5" class="hud-l">SYSTEM.PROFILE // DEVELOPER TELEMETRY</text>
+    <text x="856" y="24.5" text-anchor="end" class="hud-r">STATUS: ONLINE  •  REGION: INDIA  •  B.E. COMPUTER ENG.</text>
+  </g>
+
+  <!-- Left Panel: Holographic Terminal Window -->
+  <g>
+    <rect x="20" y="54" width="424" height="232" rx="12" fill="url(#ab_term)" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.1"/>
+    <!-- Terminal Header -->
+    <rect x="20" y="54" width="424" height="28" rx="12" fill="#0A1628"/>
+    <rect x="20" y="70" width="424" height="12" fill="#0A1628"/>
+    <line x1="20" y1="82" x2="444" y2="82" stroke="#00E5FF" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="36" cy="68" r="4" fill="#FF5F56"/>
+    <circle cx="50" cy="68" r="4" fill="#FFBD2E"/>
+    <circle cx="64" cy="68" r="4" fill="#27C93F"/>
+    <text x="82" y="71.5" class="t-bar">jatin@command-center: ~/system.profile.ts</text>
+
+    <!-- Terminal Code Lines -->
+    <text x="34" y="103" class="code"><tspan class="kw">const</tspan> developer = {</text>
+    <text x="34" y="121" class="code">  <tspan class="key">name</tspan>:      <tspan class="str">"Jatin Patil"</tspan>,</text>
+    <text x="34" y="139" class="code">  <tspan class="key">handle</tspan>:    <tspan class="str">"@jatinpatil45"</tspan>,</text>
+    <text x="34" y="157" class="code">  <tspan class="key">role</tspan>:      <tspan class="str">"Computer Engineering Student"</tspan>,</text>
+    <text x="34" y="175" class="code">  <tspan class="key">location</tspan>:  <tspan class="str">"India"</tspan>,</text>
+    <text x="34" y="193" class="code">  <tspan class="key">focus</tspan>:     [<tspan class="str">"AI/ML"</tspan>, <tspan class="str">"Data Science"</tspan>, <tspan class="str">"Full-Stack"</tspan>],</text>
+    <text x="34" y="211" class="code">  <tspan class="key">learning</tspan>:  [<tspan class="str">"DSA"</tspan>, <tspan class="str">"Applied AI"</tspan>, <tspan class="str">"Web Systems"</tspan>],</text>
+    <text x="34" y="229" class="code">  <tspan class="key">portfolio</tspan>: <tspan class="str">"jatinpatil45.vercel.app"</tspan>,</text>
+    <text x="34" y="247" class="code">};</text>
+    <text x="34" y="271" class="code"><tspan class="cmt">$ echo $MISSION ▸ </tspan><tspan class="str">"Ideas → Code → Impact"</tspan><tspan class="blink" fill="#00E5FF"> ▌</tspan></text>
+  </g>
+
+  <!-- Right Panel: 2x2 Holographic Telemetry Cards -->
+  <!-- Card 1: Identity -->
+  <g>
+    <rect x="460" y="54" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.1"/>
+    <rect x="476" y="54.5" width="48" height="2" rx="1" fill="#00E5FF"/>
+    <text x="474" y="74" class="ctag" fill="#00E5FF">01 // IDENTITY</text>
+    <text x="474" y="94" class="ctit">Computer Eng. Student</text>
+    <text x="474" y="114" class="cbody">Undergraduate builder from</text>
+    <text x="474" y="130" class="cbody">India crafting web apps &amp;</text>
+    <text x="474" y="146" class="cbody">AI-powered solutions.</text>
+  </g>
+
+  <!-- Card 2: Interests -->
+  <g>
+    <rect x="666" y="54" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#0077FF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <rect x="682" y="54.5" width="48" height="2" rx="1" fill="#0077FF"/>
+    <text x="680" y="74" class="ctag" fill="#38BDF8">02 // INTERESTS</text>
+    <text x="680" y="94" class="ctit">AI, Data &amp; Full-Stack</text>
+    <text x="680" y="114" class="cbody">Artificial Intelligence, ML,</text>
+    <text x="680" y="130" class="cbody">Data Science &amp; modern</text>
+    <text x="680" y="146" class="cbody">interactive interfaces.</text>
+  </g>
+
+  <!-- Card 3: Active Learning -->
+  <g>
+    <rect x="460" y="177" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.1"/>
+    <rect x="476" y="177.5" width="48" height="2" rx="1" fill="#8B5CF6"/>
+    <text x="474" y="197" class="ctag" fill="#A78BFA">03 // LEARNING</text>
+    <text x="474" y="217" class="ctit">DSA &amp; Applied AI</text>
+    <text x="474" y="237" class="cbody">Sharpening programming,</text>
+    <text x="474" y="253" class="cbody">algorithms, problem-solving</text>
+    <text x="474" y="269" class="cbody">&amp; cloud-backed systems.</text>
+  </g>
+
+  <!-- Card 4: Goals / Mission -->
+  <g>
+    <rect x="666" y="177" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.1"/>
+    <rect x="682" y="177.5" width="48" height="2" rx="1" fill="#00E5FF"/>
+    <text x="680" y="197" class="ctag" fill="#00E5FF">04 // MISSION</text>
+    <text x="680" y="217" class="ctit">Learn By Building</text>
+    <text x="680" y="237" class="cbody">"Turning ideas into code,</text>
+    <text x="680" y="253" class="cbody">and code into something</text>
+    <text x="680" y="269" class="cbody">genuinely useful."</text>
+  </g>
+
+  <!-- Outer Neon Border + Corner Brackets -->
+  <rect x="3" y="3" width="874" height="298" rx="16" fill="none" stroke="url(#ab_border)" stroke-width="1.4"/>
+  <path d="M18 3 L7 3 Q3 3 3 7 L3 18" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M862 3 L873 3 Q877 3 877 7 L877 18" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 301 L7 301 Q3 301 3 297 L3 286" fill="none" stroke="#0077FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M862 301 L873 301 Q877 301 877 297 L877 286" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

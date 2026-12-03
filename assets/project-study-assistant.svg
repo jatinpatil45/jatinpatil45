@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="324" viewBox="0 0 440 324" role="img" aria-label="AI Study Assistant — AI / ML">
+  <defs>
+    <linearGradient id="project_study_assistant_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B14"/>
+      <stop offset="48%" stop-color="#09172E"/>
+      <stop offset="100%" stop-color="#130E2A"/>
+    </linearGradient>
+    <linearGradient id="project_study_assistant_border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#0077FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="project_study_assistant_topbeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#0077FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0077FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="project_study_assistant_orb1" cx="88%" cy="12%" r="52%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="project_study_assistant_orb2" cx="10%" cy="90%" r="46%">
+      <stop offset="0%" stop-color="#0077FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0077FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="project_study_assistant_shimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="project_study_assistant_grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#00E5FF" stroke-opacity="0.06" stroke-width="0.8"/>
+    </pattern>
+    <clipPath id="project_study_assistant_clip">
+      <rect x="4" y="4" width="432" height="316" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title  { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+    .sub    { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00E5FF; letter-spacing: 0.8px; }
+    .desc   { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #CBD5E1; }
+    .hl     { font: 500 11.4px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94A3B8; }
+    .cat    { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E0F2FE; letter-spacing: 0.7px; }
+    .status { font: 700 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00E5FF; letter-spacing: 0.7px; }
+    .pill   { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }
+    .hud    { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; letter-spacing: 1px; }
+    .hud-r  { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00E5FF; letter-spacing: 0.7px; }
+    .pulse  { animation: project_study_assistant_pulse 2.1s ease-in-out infinite; }
+    .sweep  { animation: project_study_assistant_sweep 6.5s ease-in-out 0s infinite; }
+    @keyframes project_study_assistant_pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+    @keyframes project_study_assistant_sweep { 0% { transform: translateX(-260px); } 45%, 100% { transform: translateX(540px); } }
+  </style>
+
+  <!-- Outer 3D Shadow Backplate -->
+  <rect x="2" y="2" width="436" height="320" rx="18" fill="#030712"/>
+
+  <g clip-path="url(#project_study_assistant_clip)">
+    <rect x="4" y="4" width="432" height="316" rx="16" fill="url(#project_study_assistant_bg)"/>
+    <rect x="4" y="4" width="432" height="316" fill="url(#project_study_assistant_grid)"/>
+    <rect x="4" y="4" width="432" height="316" fill="url(#project_study_assistant_orb1)"/>
+    <rect x="4" y="4" width="432" height="316" fill="url(#project_study_assistant_orb2)"/>
+
+    <!-- Animated Holographic Glass Sweep -->
+    <polygon points="-140,0 -40,0 70,324 -30,324" fill="url(#project_study_assistant_shimmer)" class="sweep"/>
+
+    <!-- Top Glowing Laser Highlight -->
+    <rect x="24" y="4" width="392" height="2.4" fill="url(#project_study_assistant_topbeam)"/>
+    <rect x="10" y="10" width="420" height="304" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+  </g>
+
+  <!-- Neon Outer Border & Corner Brackets -->
+  <rect x="4" y="4" width="432" height="316" rx="16" fill="none" stroke="url(#project_study_assistant_border)" stroke-width="1.45"/>
+  <path d="M18 4 L8 4 Q4 4 4 8 L4 20" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M422 4 L432 4 Q436 4 436 8 L436 20" fill="none" stroke="#0077FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 320 L8 320 Q4 320 4 316 L4 304" fill="none" stroke="#0077FF" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M422 320 L432 320 Q436 320 436 316 L436 304" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Header Row -->
+  <rect x="24" y="22" width="46" height="46" rx="12" fill="#07162A" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="1.25"/>
+  <g transform="translate(35, 33)">
+    
+      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#00E5FF" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#00E5FF" stroke-width="1.8" fill="none"/>
+      <path d="M12 6.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z" fill="#00E5FF"/>
+    
+  </g>
+
+  <rect x="342.0" y="22" width="72.0" height="21" rx="6" fill="#07182E" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="378.0" y="35.8" text-anchor="middle" class="cat">AI / ML</text>
+
+  <rect x="296" y="49" width="118" height="19" rx="9.5" fill="#042530" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="0.9"/>
+  <circle cx="309" cy="58.5" r="3.3" fill="#00E5FF" class="pulse"/>
+  <text x="319" y="61.8" class="status">LIVE ON VERCEL</text>
+
+  <!-- Title & Subtitle -->
+  <text x="26" y="95" class="title">AI Study Assistant</text>
+  <text x="26" y="112" class="sub">▸ STUDYMATE AI  •  EDTECH PLATFORM</text>
+
+  <!-- Description -->
+  <text x="26" y="132" class="desc">Intelligent study platform helping students learn smarter</text>
+  <text x="26" y="149" class="desc">with interactive PDF understanding and AI study tools.</text>
+
+  <!-- Inset Capabilities Glass Box -->
+  <rect x="26" y="164" width="388" height="54" rx="10" fill="#040B16" fill-opacity="0.75" stroke="#00E5FF" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="38" y="186" class="hl"><tspan fill="#00E5FF" font-weight="700">▸ </tspan>PDF Document Q&amp;A with page-cited AI explanations</text>
+  <text x="38" y="205" class="hl"><tspan fill="#00E5FF" font-weight="700">▸ </tspan>Structured smart notes, summaries &amp; practice quizzes</text>
+
+  <!-- Tech Stack Section -->
+  <line x1="26" y1="234" x2="414" y2="234" stroke="#00E5FF" stroke-opacity="0.18" stroke-width="1"/>
+  <g>
+    <rect x="26.0" y="247" width="50.5" height="23" rx="6" fill="#07162A" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="51.2" y="262" text-anchor="middle" class="pill">React</text>
+  </g>
+  <g>
+    <rect x="83.5" y="247" width="83.0" height="23" rx="6" fill="#07162A" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="125.0" y="262" text-anchor="middle" class="pill">TypeScript</text>
+  </g>
+  <g>
+    <rect x="173.5" y="247" width="63.5" height="23" rx="6" fill="#07162A" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="205.2" y="262" text-anchor="middle" class="pill">Node.js</text>
+  </g>
+  <g>
+    <rect x="244.0" y="247" width="70.0" height="23" rx="6" fill="#07162A" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="279.0" y="262" text-anchor="middle" class="pill">Firebase</text>
+  </g>
+  <g>
+    <rect x="321.0" y="247" width="76.5" height="23" rx="6" fill="#07162A" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="359.2" y="262" text-anchor="middle" class="pill">Gemini AI</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="4" y="286" width="432" height="34" fill="#040A14" fill-opacity="0.72" clip-path="url(#project_study_assistant_clip)"/>
+  <line x1="4" y1="286" x2="436" y2="286" stroke="#00E5FF" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="26" y="306.5" class="hud">FLAGSHIP // 01</text>
+  <text x="414" y="306.5" text-anchor="end" class="hud-r">VERIFIED GITHUB + LIVE VERCEL</text>
+</svg>

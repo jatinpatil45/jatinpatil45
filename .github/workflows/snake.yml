@@ -1,0 +1,49 @@
+name: Generate Contribution Visuals (Snake & 3D Graph)
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: jatinpatil45
+          outputs: |
+            dist/github-snake.svg?color_snake=%2300E5FF&color_dots=%23EBEDF0,%2399F3FF,%234CE4FF,%2300B8D4,%230077FF
+            dist/github-snake-dark.svg?color_snake=%2300E5FF&color_dots=%230A1628,%230A3656,%23005F8C,%2300A3CC,%2300E5FF
+
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: jatinpatil45
+
+      - name: Collect all generated SVGs into dist
+        run: |
+          mkdir -p dist
+          cp -v profile-3d-contrib/*.svg dist/
+          ls -la dist/
+
+      - name: Publish snake and 3D graph to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
