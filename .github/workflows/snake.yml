@@ -25,8 +25,8 @@ jobs:
         with:
           github_user_name: jatinpatil45
           outputs: |
-            dist/github-snake.svg?color_snake=%2300E5FF&color_dots=%23EBEDF0,%2399F3FF,%234CE4FF,%2300B8D4,%230077FF
-            dist/github-snake-dark.svg?color_snake=%2300E5FF&color_dots=%230A1628,%230A3656,%23005F8C,%2300A3CC,%2300E5FF
+            dist/github-snake.svg?color_snake=%231F6FEB&color_dots=%23EBEDF0,%239BE9A8,%2340C463,%2330A14E,%23216E39
+            dist/github-snake-dark.svg?color_snake=%2358A6FF&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
 
       - name: Generate 3D contribution graph
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3

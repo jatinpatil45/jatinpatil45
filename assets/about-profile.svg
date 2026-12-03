@@ -1,146 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" role="img" aria-label="Jatin Patil — Futuristic System Profile Panel">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" role="img" aria-label="About Jatin Patil — Developer Profile">
   <defs>
     <linearGradient id="ab_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050B14"/>
-      <stop offset="50%" stop-color="#081426"/>
-      <stop offset="100%" stop-color="#110E26"/>
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111722"/>
     </linearGradient>
-    <linearGradient id="ab_border" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#0077FF" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.85"/>
+    <linearGradient id="ab_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151C28"/>
+      <stop offset="100%" stop-color="#101621"/>
     </linearGradient>
-    <linearGradient id="ab_term" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#071222"/>
-      <stop offset="100%" stop-color="#040A14"/>
-    </linearGradient>
-    <linearGradient id="ab_card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A182E" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#071020" stop-opacity="0.95"/>
-    </linearGradient>
-    <radialGradient id="ab_orb1" cx="15%" cy="15%" r="48%">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="ab_orb2" cx="88%" cy="85%" r="48%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="ab_grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#00E5FF" stroke-opacity="0.05" stroke-width="0.8"/>
-    </pattern>
     <clipPath id="ab_clip">
-      <rect x="3" y="3" width="874" height="298" rx="16"/>
+      <rect x="1" y="1" width="878" height="294" rx="14"/>
     </clipPath>
   </defs>
 
   <style>
-    .hud-l { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00E5FF; letter-spacing: 1.1px; }
-    .hud-r { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }
-    .t-bar { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
-    .code  { font: 500 11.2px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #CBD5E1; }
-    .kw    { fill: #C084FC; font-weight: 600; }
-    .key   { fill: #38BDF8; }
-    .str   { fill: #67E8F9; }
-    .cmt   { fill: #64748B; }
-    .ctag  { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.9px; }
-    .ctit  { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F8FAFC; }
-    .cbody { font: 400 11.2px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94A3B8; }
-    .pulse { }
-    .blink { }
+    .hdr-l { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #E2E8F0; }
+    .hdr-r { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
+    .t-bar { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
+    .code  { font: 500 11.2px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #C9D1D9; }
+    .kw    { fill: #FF7B72; font-weight: 600; }
+    .key   { fill: #79C0FF; }
+    .str   { fill: #A5D6FF; }
+    .cmt   { fill: #8B949E; }
+    .ctag  { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #58A6FF; letter-spacing: 0.4px; }
+    .ctit  { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #F1F5F9; }
+    .cbody { font: 400 11.3px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: #94A3B8; }
   </style>
 
-  <!-- Outer Frame -->
-  <rect x="1" y="1" width="878" height="302" rx="18" fill="#030712"/>
-
   <g clip-path="url(#ab_clip)">
-    <rect x="3" y="3" width="874" height="298" fill="url(#ab_bg)"/>
-    <rect x="3" y="3" width="874" height="298" fill="url(#ab_grid)"/>
-    <rect x="3" y="3" width="874" height="298" fill="url(#ab_orb1)"/>
-    <rect x="3" y="3" width="874" height="298" fill="url(#ab_orb2)"/>
+    <rect x="1" y="1" width="878" height="294" fill="url(#ab_bg)"/>
 
-    <!-- Top HUD Strip -->
-    <rect x="3" y="3" width="874" height="36" fill="#040A15" fill-opacity="0.76"/>
-    <line x1="3" y1="39" x2="877" y2="39" stroke="url(#ab_border)" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="24" cy="21" r="4" fill="#00E5FF" class="pulse"/>
-    <text x="36" y="24.5" class="hud-l">SYSTEM.PROFILE // DEVELOPER TELEMETRY</text>
-    <text x="856" y="24.5" text-anchor="end" class="hud-r">STATUS: ONLINE  •  REGION: INDIA  •  B.E. COMPUTER ENG.</text>
+    <!-- Clean Minimal Header Strip -->
+    <rect x="1" y="1" width="878" height="36" fill="#0F1520"/>
+    <line x1="1" y1="37" x2="879" y2="37" stroke="#212936" stroke-width="1"/>
+    <circle cx="22" cy="19" r="3.2" fill="#22C55E"/>
+    <text x="34" y="23" class="hdr-l">Developer Overview</text>
+    <text x="858" y="22.5" text-anchor="end" class="hdr-r">B.E. Computer Engineering  •  India</text>
   </g>
 
-  <!-- Left Panel: Holographic Terminal Window -->
+  <!-- Left Panel: Authentic VS Code / GitHub Dark Editor Card -->
   <g>
-    <rect x="20" y="54" width="424" height="232" rx="12" fill="url(#ab_term)" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.1"/>
-    <!-- Terminal Header -->
-    <rect x="20" y="54" width="424" height="28" rx="12" fill="#0A1628"/>
-    <rect x="20" y="70" width="424" height="12" fill="#0A1628"/>
-    <line x1="20" y1="82" x2="444" y2="82" stroke="#00E5FF" stroke-opacity="0.18" stroke-width="1"/>
-    <circle cx="36" cy="68" r="4" fill="#FF5F56"/>
-    <circle cx="50" cy="68" r="4" fill="#FFBD2E"/>
-    <circle cx="64" cy="68" r="4" fill="#27C93F"/>
-    <text x="82" y="71.5" class="t-bar">jatin@command-center: ~/system.profile.ts</text>
+    <rect x="18" y="52" width="424" height="226" rx="10" fill="#0D1117" stroke="#263042" stroke-width="1"/>
+    <rect x="18" y="52" width="424" height="28" rx="10" fill="#161B22"/>
+    <rect x="18" y="68" width="424" height="12" fill="#161B22"/>
+    <line x1="18" y1="80" x2="442" y2="80" stroke="#21262D" stroke-width="1"/>
+    <circle cx="34" cy="66" r="3.8" fill="#475569"/>
+    <circle cx="47" cy="66" r="3.8" fill="#475569"/>
+    <circle cx="60" cy="66" r="3.8" fill="#475569"/>
+    <text x="76" y="69.5" class="t-bar">profile.ts</text>
 
-    <!-- Terminal Code Lines -->
-    <text x="34" y="103" class="code"><tspan class="kw">const</tspan> developer = {</text>
-    <text x="34" y="121" class="code">  <tspan class="key">name</tspan>:      <tspan class="str">"Jatin Patil"</tspan>,</text>
-    <text x="34" y="139" class="code">  <tspan class="key">handle</tspan>:    <tspan class="str">"@jatinpatil45"</tspan>,</text>
-    <text x="34" y="157" class="code">  <tspan class="key">role</tspan>:      <tspan class="str">"Computer Engineering Student"</tspan>,</text>
-    <text x="34" y="175" class="code">  <tspan class="key">location</tspan>:  <tspan class="str">"India"</tspan>,</text>
-    <text x="34" y="193" class="code">  <tspan class="key">focus</tspan>:     [<tspan class="str">"AI/ML"</tspan>, <tspan class="str">"Data Science"</tspan>, <tspan class="str">"Full-Stack"</tspan>],</text>
-    <text x="34" y="211" class="code">  <tspan class="key">learning</tspan>:  [<tspan class="str">"DSA"</tspan>, <tspan class="str">"Applied AI"</tspan>, <tspan class="str">"Web Systems"</tspan>],</text>
-    <text x="34" y="229" class="code">  <tspan class="key">portfolio</tspan>: <tspan class="str">"jatinpatil45.vercel.app"</tspan>,</text>
-    <text x="34" y="247" class="code">};</text>
-    <text x="34" y="271" class="code"><tspan class="cmt">$ echo $MISSION ▸ </tspan><tspan class="str">"Ideas → Code → Impact"</tspan><tspan class="blink" fill="#00E5FF"> ▌</tspan></text>
+    <text x="32" y="101" class="code"><tspan class="kw">const</tspan> jatin = {</text>
+    <text x="32" y="119" class="code">  <tspan class="key">name</tspan>:      <tspan class="str">"Jatin Patil"</tspan>,</text>
+    <text x="32" y="137" class="code">  <tspan class="key">role</tspan>:      <tspan class="str">"Computer Engineering Student"</tspan>,</text>
+    <text x="32" y="155" class="code">  <tspan class="key">location</tspan>:  <tspan class="str">"India"</tspan>,</text>
+    <text x="32" y="173" class="code">  <tspan class="key">interests</tspan>: [<tspan class="str">"AI/ML"</tspan>, <tspan class="str">"Data Science"</tspan>, <tspan class="str">"Full-Stack"</tspan>],</text>
+    <text x="32" y="191" class="code">  <tspan class="key">learning</tspan>:  [<tspan class="str">"DSA"</tspan>, <tspan class="str">"Applied ML"</tspan>, <tspan class="str">"Web Systems"</tspan>],</text>
+    <text x="32" y="209" class="code">  <tspan class="key">portfolio</tspan>: <tspan class="str">"jatinpatil45.vercel.app"</tspan>,</text>
+    <text x="32" y="227" class="code">};</text>
+    <text x="32" y="256" class="code"><tspan class="cmt">// Turning ideas into code, and code into something useful.</tspan></text>
   </g>
 
-  <!-- Right Panel: 2x2 Holographic Telemetry Cards -->
-  <!-- Card 1: Identity -->
+  <!-- Right Panel: Clean 2x2 Bento Grid -->
   <g>
-    <rect x="460" y="54" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.1"/>
-    <rect x="476" y="54.5" width="48" height="2" rx="1" fill="#00E5FF"/>
-    <text x="474" y="74" class="ctag" fill="#00E5FF">01 // IDENTITY</text>
-    <text x="474" y="94" class="ctit">Computer Eng. Student</text>
-    <text x="474" y="114" class="cbody">Undergraduate builder from</text>
-    <text x="474" y="130" class="cbody">India crafting web apps &amp;</text>
-    <text x="474" y="146" class="cbody">AI-powered solutions.</text>
+    <rect x="456" y="52" width="196" height="106" rx="10" fill="url(#ab_card)" stroke="#263042" stroke-width="1"/>
+    <text x="470" y="72" class="ctag">01  Background</text>
+    <text x="470" y="92" class="ctit">Computer Eng. Student</text>
+    <text x="470" y="111" class="cbody">Studying in India and building</text>
+    <text x="470" y="127" class="cbody">practical web applications</text>
+    <text x="470" y="143" class="cbody">and AI-powered tools.</text>
   </g>
 
-  <!-- Card 2: Interests -->
   <g>
-    <rect x="666" y="54" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#0077FF" stroke-opacity="0.45" stroke-width="1.1"/>
-    <rect x="682" y="54.5" width="48" height="2" rx="1" fill="#0077FF"/>
-    <text x="680" y="74" class="ctag" fill="#38BDF8">02 // INTERESTS</text>
-    <text x="680" y="94" class="ctit">AI, Data &amp; Full-Stack</text>
-    <text x="680" y="114" class="cbody">Artificial Intelligence, ML,</text>
-    <text x="680" y="130" class="cbody">Data Science &amp; modern</text>
-    <text x="680" y="146" class="cbody">interactive interfaces.</text>
+    <rect x="664" y="52" width="198" height="106" rx="10" fill="url(#ab_card)" stroke="#263042" stroke-width="1"/>
+    <text x="678" y="72" class="ctag">02  Interests</text>
+    <text x="678" y="92" class="ctit">AI, Data &amp; Full-Stack</text>
+    <text x="678" y="111" class="cbody">Artificial Intelligence, ML,</text>
+    <text x="678" y="127" class="cbody">Data Science, and modern</text>
+    <text x="678" y="143" class="cbody">end-to-end web engineering.</text>
   </g>
 
-  <!-- Card 3: Active Learning -->
   <g>
-    <rect x="460" y="177" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.1"/>
-    <rect x="476" y="177.5" width="48" height="2" rx="1" fill="#8B5CF6"/>
-    <text x="474" y="197" class="ctag" fill="#A78BFA">03 // LEARNING</text>
-    <text x="474" y="217" class="ctit">DSA &amp; Applied AI</text>
-    <text x="474" y="237" class="cbody">Sharpening programming,</text>
-    <text x="474" y="253" class="cbody">algorithms, problem-solving</text>
-    <text x="474" y="269" class="cbody">&amp; cloud-backed systems.</text>
+    <rect x="456" y="172" width="196" height="106" rx="10" fill="url(#ab_card)" stroke="#263042" stroke-width="1"/>
+    <text x="470" y="192" class="ctag">03  Currently Learning</text>
+    <text x="470" y="212" class="ctit">DSA &amp; Applied AI</text>
+    <text x="470" y="231" class="cbody">Strengthening algorithms,</text>
+    <text x="470" y="247" class="cbody">problem-solving, and clean</text>
+    <text x="470" y="263" class="cbody">full-stack architecture.</text>
   </g>
 
-  <!-- Card 4: Goals / Mission -->
   <g>
-    <rect x="666" y="177" width="194" height="109" rx="11" fill="url(#ab_card)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.1"/>
-    <rect x="682" y="177.5" width="48" height="2" rx="1" fill="#00E5FF"/>
-    <text x="680" y="197" class="ctag" fill="#00E5FF">04 // MISSION</text>
-    <text x="680" y="217" class="ctit">Learn By Building</text>
-    <text x="680" y="237" class="cbody">"Turning ideas into code,</text>
-    <text x="680" y="253" class="cbody">and code into something</text>
-    <text x="680" y="269" class="cbody">genuinely useful."</text>
+    <rect x="664" y="172" width="198" height="106" rx="10" fill="url(#ab_card)" stroke="#263042" stroke-width="1"/>
+    <text x="678" y="192" class="ctag">04  Approach</text>
+    <text x="678" y="212" class="ctit">Learn By Building</text>
+    <text x="678" y="231" class="cbody">Shipping real projects that</text>
+    <text x="678" y="247" class="cbody">turn ideas into genuinely</text>
+    <text x="678" y="263" class="cbody">useful software.</text>
   </g>
 
-  <!-- Outer Neon Border + Corner Brackets -->
-  <rect x="3" y="3" width="874" height="298" rx="16" fill="none" stroke="url(#ab_border)" stroke-width="1.4"/>
-  <path d="M18 3 L7 3 Q3 3 3 7 L3 18" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M862 3 L873 3 Q877 3 877 7 L877 18" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M18 301 L7 301 Q3 301 3 297 L3 286" fill="none" stroke="#0077FF" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M862 301 L873 301 Q877 301 877 297 L877 286" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="1" y="1" width="878" height="294" rx="14" fill="none" stroke="#262F3F" stroke-width="1.2"/>
 </svg>
