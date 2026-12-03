@@ -1,221 +1,127 @@
-&#x20;\<!-- ═══════════════════════════════════════ -->
+<p align="center">
+<h1 align="center">
+  👋 Hey, I'm <span style="color:#00E5FF">Jatin Patil</span>
+</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;AI+%26+Data+Science+Enthusiast;Building+AI-Powered+Projects;Learning+Something+New+Every+Day" alt="Typing introduction" />
+</p>
 
-\<!--           JATIN PATIL | README          -->
+<p align="center">
+  <a href="https://github.com/jatinpatil45">
+    <img src="https://img.shields.io/badge/GitHub-View%20Profile-00B8D4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+  <a href="https://github.com/jatinpatil45?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Projects-00B8D4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+  </a>
+  <a href="https://jatinpatil45.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00B8D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
-\<!-- ═══════════════════════════════════════ -->
+---
+## 💫 About Me
 
-\<div align="center">
+🎓 Computer Engineering student from India  
+🤖 Interested in Artificial Intelligence, Machine Learning and Data Science  
+💻 Building web applications and AI-powered projects  
+🌱 Improving my programming, DSA and problem-solving skills  
+🚀 Learning by building real-world projects  
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:063B59,100:00E5FF&text=JATIN%20PATIL&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=ENGINEERING%20THE%20FUTURE%20WITH%20AI&descSize=15&descAlignY=65&stroke=00E5FF&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:020617,50:063B59,100:00E5FF\&text=JATIN%20PATIL\&fontColor=FFFFFF\&fontSize=65\&fontAlignY=45\&desc=ENGINEERING%20THE%20FUTURE%20WITH%20AI\&descSize=15\&descAlignY=65\&stroke=00E5FF\&strokeWidth=1)" />
+> *Turning ideas into code, and code into something useful.*
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;AI+%26+Data+Science+Enthusiast;Full+Stack+Developer+in+Progress;Building+Intelligent+Digital+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=2800\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=Computer+Engineering+Student;AI+%26+Data+Science+Enthusiast;Full+Stack+Developer+in+Progress;Building+Intelligent+Digital+Experiences)" />
+## 🧰 Technologies & Tools
 
-\<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,firebase,git,github,vscode,gcp&theme=dark" alt="Technology icons" />
+</p>
 
-\<a href="[https://github.com/jatinpatil45](https://github.com/jatinpatil45)"> \<img src="[https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)"/> \</a> \<a href="[https://jatinpatil45.vercel.app/](https://jatinpatil45.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-0077B6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-0077B6?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a> \<a href="[https://github.com/jatinpatil45?tab=repositories](https://github.com/jatinpatil45?tab=repositories)"> \<img src="[https://img.shields.io/badge/PROJECTS-00E5FF?style=for-the-badge&logo=rocket&logoColor=black](https://img.shields.io/badge/PROJECTS-00E5FF?style=for-the-badge\&logo=rocket\&logoColor=black)"/> \</a>
 
-\</div>
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatinpatil45/jatinpatil45/output/github-snake-dark.svg" alt="GitHub contribution snake animation" />
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=jatinpatil45&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=jatinpatil45&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=jatinpatil45&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak" />
+</p>
+
+
+## 🚀 Projects
+
+<p align="center">
+  <a href="https://github.com/jatinpatil45?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-00E5FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+  </a>
+</p>
+
+- 🤖 **AI Study Assistant** — AI-powered study support for notes, summaries and quizzes.
+- 🌐 **AI Website Builder** — Exploring AI-assisted website generation.
+- 🏠 **House Price Prediction** — Machine learning for property price prediction.
+
+*Project descriptions reflect current areas of interest; add repository links as each project becomes public.*
+
+## 🌐 Connect With Me
+
+<h2 align="center">🌐 Let's Connect</h2>
+
+<p align="center">
+  <i>Have an idea, a project, or just want to talk tech? Let's connect!</i>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jatin-patil-b75146376">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/jatin.__.0.7">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="mailto:jatinpatil2233@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>⚡ Open to learning, collaboration, and exciting tech projects.</sub>
+</p>
 
 ---
 
-## ◈ 01 / SYSTEM PROFILE
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jatinpatil45&style=flat-square&color=00E5FF&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-```yaml
-NAME: Jatin Patil
-ROLE: Computer Engineering Student
-LOCATION: India
-INTERESTS:
-  - Artificial Intelligence
-  - Data Science
-  - Machine Learning
-  - Full Stack Development
-CURRENT_MISSION: Building useful AI-powered applications
-MINDSET: Learn | Build | Innovate
-STATUS: Always Exploring
-```
-
-I'm passionate about technology, intelligent systems, and creating projects that solve real-world problems.
-
-I enjoy experimenting with AI, developing web applications, and turning ideas into working products.
+<p align="center">
+  <i>Code. Learn. Build. Repeat. 💻</i>
+</p>
 
 ---
 
-## ◈ 02 / TECHNOLOGY ARSENAL
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Thanks+For+Visiting!;Keep+Learning+%26+Building!;See+You+Around+%F0%9F%91%8B" alt="Thanks for visiting" />
+</p>
 
-\<div align="center">
+<p align="center">
+  <a href="https://github.com/jatinpatil45?tab=repositories">
+    <img src="https://img.shields.io/badge/⭐_Star_My_Repositories-00B8D4?style=for-the-badge&logoColor=white" alt="Star my repositories" />
+  </a>
+</p>
 
-### PROGRAMMING LANGUAGES
+<h3 align="center">
+  💙 Show some love by starring my repositories!
+</h3>
 
-\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=python,java,js,ts,html,css\&theme=dark)"/>
+<p align="center">
+  <sub>Made with 💻 and lots of ☕ by Jatin Patil</sub>
+</p>
 
-### FRAMEWORKS & DEVELOPMENT
 
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,firebase,git,github,vscode,vercel&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express,firebase,git,github,vscode,vercel\&theme=dark)"/>
-
-### AI & DATA SCIENCE
-
-\<img src="[https://skillicons.dev/icons?i=pytorch,opencv,sklearn,gcp&theme=dark](https://skillicons.dev/icons?i=pytorch,opencv,sklearn,gcp\&theme=dark)"/>
-
-\</div>
-
----
-
-## ◈ 03 / FEATURED PROJECTS
-
-\<div align="center">
-
-### ⚡ PROJECT SHOWCASE
-
-\</div>
-
-\<table> \<tr> \<td width="50%" valign="top">
-
-### 🤖 AI Study Assistant
-
-An intelligent learning platform designed to help students understand study material.
-
-- PDF and notes support
-- AI summaries
-- Question answering
-- MCQ generation
-
-**Focus:** Generative AI | Education
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🌐 AI Clone Builder
-
-An AI-powered website-building project focused on creating digital experiences.
-
-- AI-assisted generation
-- Web development
-- Deployment workflow
-
-**Focus:** AI | Web Development
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### 🚦 SCVA-Net
-
-A computer vision traffic analysis project.
-
-- Traffic video analysis
-- OpenCV
-- PyTorch
-- Deep learning experimentation
-
-**Focus:** Computer Vision | AI
-
-\</td>
-\<td width="50%" valign="top">
-
-### 📊 LangChain Business Analysis Agent
-
-An intelligent agent concept for business analysis and information processing.
-
-- AI agent workflows
-- LangChain
-- Business insights
-
-**Focus:** AI Agents | Data Analysis
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🛍️ T-Shirt Store
-
-A web-based shopping application.
-
-- Product interface
-- Firebase integration
-- Web development
-
-**Focus:** Full Stack | Firebase
-
-\</td>
-\<td width="50%" valign="top">
-
-### 📱 Sahayak AI
-
-An AI-focused assistant project designed to explore helpful digital experiences.
-
-**Focus:** Artificial Intelligence | Application Development
-
-\</td>
-\</tr>
-\</table>
-
-\<div align="center">
-
-\<a href="[https://github.com/jatinpatil45?tab=repositories](https://github.com/jatinpatil45?tab=repositories)">
-\<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
-
-\</div>
-
----
-
-## ◈ 04 / GITHUB INTELLIGENCE
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=jatinpatil45&show_icons=true&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=jatinpatil45\&show_icons=true\&hide_border=true\&bg_color=020617\&title_color=00E5FF\&icon_color=00E5FF\&text_color=FFFFFF)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jatinpatil45&layout=compact&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=jatinpatil45\&layout=compact\&hide_border=true\&bg_color=020617\&title_color=00E5FF\&text_color=FFFFFF)"/>
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=jatinpatil45&theme=dark&hide_border=true&background=020617&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=jatinpatil45\&theme=dark\&hide_border=true\&background=020617\&ring=00E5FF\&fire=00E5FF\&currStreakLabel=00E5FF)"/>
-
-\</div>
-
----
-
-## ◈ 05 / 3D CONTRIBUTION UNIVERSE
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/jatinpatil45/jatinpatil45/output/profile-night-rainbow.svg](https://raw.githubusercontent.com/jatinpatil45/jatinpatil45/output/profile-night-rainbow.svg)" width="100%" alt="3D GitHub contribution graph"/>
-
-\<br/>
-
-\<img src="[https://raw.githubusercontent.com/jatinpatil45/jatinpatil45/output/github-snake-dark.svg](https://raw.githubusercontent.com/jatinpatil45/jatinpatil45/output/github-snake-dark.svg)" width="100%" alt="Contribution snake"/>
-
-\</div>
-
----
-
-## ◈ 06 / CONNECT TO MY NETWORK
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/jatin-patil-b75146376](https://www.linkedin.com/in/jatin-patil-b75146376)"> \<img src="[https://img.shields.io/badge/LINKEDIN-00A6D6?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-00A6D6?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://www.instagram.com/jatin.\_\_.0.7](https://www.instagram.com/jatin.__.0.7)"> \<img src="[https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a> \<a href="mailto\:jatinpatil2233\@gmail.com"> \<img src="[https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-\<a href="[https://jatinpatil45.vercel.app/](https://jatinpatil45.vercel.app/)">
-\<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00E5FF?style=for-the-badge\&logo=vercel\&logoColor=black)"/>
-\</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=THANKS+FOR+VISITING!;KEEP+BUILDING+THE+FUTURE.;SEE+YOU+IN+THE+NEXT+PROJECT](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=600\&lines=THANKS+FOR+VISITING!;KEEP+BUILDING+THE+FUTURE.;SEE+YOU+IN+THE+NEXT+PROJECT)!" />
-
-\<br/>
-
-**⚡ THINK. CODE. INNOVATE. ⚡**
-
-\<sub>Designed with 💙 by Jatin Patil\</sub>
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=jatinpatil45&style=for-the-badge&color=00E5FF&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=jatinpatil45\&style=for-the-badge\&color=00E5FF\&label=PROFILE+VISITORS)"/>
-
-\</div>
