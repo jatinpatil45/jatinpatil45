@@ -29,21 +29,22 @@ jobs:
             dist/github-snake-dark.svg?color_snake=%2300E5FF&color_dots=%230A1628,%230A3656,%23005F8C,%2300A3CC,%2300E5FF
 
       - name: Generate 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: jatinpatil45
 
-      - name: Collect all generated SVGs into dist
+      - name: Collect all generated SVGs into publish directory
         run: |
-          mkdir -p dist
-          cp -v profile-3d-contrib/*.svg dist/
-          ls -la dist/
+          mkdir -p publish
+          cp -v dist/*.svg publish/
+          cp -v profile-3d-contrib/*.svg publish/
+          ls -la publish/
 
       - name: Publish snake and 3D graph to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
