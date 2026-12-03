@@ -47,10 +47,8 @@
     .pill   { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }
     .hud    { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; letter-spacing: 1px; }
     .hud-r  { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00E5FF; letter-spacing: 0.7px; }
-    .pulse  { animation: project_ai_clone_builder_pulse 2.1s ease-in-out infinite; }
-    .sweep  { animation: project_ai_clone_builder_sweep 6.5s ease-in-out 1.6s infinite; }
-    @keyframes project_ai_clone_builder_pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
-    @keyframes project_ai_clone_builder_sweep { 0% { transform: translateX(-260px); } 45%, 100% { transform: translateX(540px); } }
+    .pulse  { }
+    .sweep  { }
   </style>
 
   <!-- Outer 3D Shadow Backplate -->
@@ -62,8 +60,8 @@
     <rect x="4" y="4" width="432" height="316" fill="url(#project_ai_clone_builder_orb1)"/>
     <rect x="4" y="4" width="432" height="316" fill="url(#project_ai_clone_builder_orb2)"/>
 
-    <!-- Animated Holographic Glass Sweep -->
-    <polygon points="-140,0 -40,0 70,324 -30,324" fill="url(#project_ai_clone_builder_shimmer)" class="sweep"/>
+    <!-- Static Diagonal Glass Specular Highlight (0% CPU cost!) -->
+    <polygon points="150,0 245,0 355,324 260,324" fill="url(#project_ai_clone_builder_shimmer)" opacity="0.45"/>
 
     <!-- Top Glowing Laser Highlight -->
     <rect x="24" y="4" width="392" height="2.4" fill="url(#project_ai_clone_builder_topbeam)"/>
