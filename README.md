@@ -142,12 +142,12 @@
 <h2 align="center">GitHub Analytics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=jatinpatil45&show_icons=true&bg_color=0D1117&title_color=F0F6FC&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=12&ring_color=58A6FF" alt="Jatin Patil GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=jatinpatil45&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=F0F6FC&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=12&ring_color=58A6FF" alt="Jatin Patil GitHub Statistics" />
   <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=jatinpatil45&layout=compact&bg_color=0D1117&title_color=F0F6FC&text_color=C9D1D9&border_color=30363D&border_radius=12" alt="Jatin Patil Most Used Languages" />
 </p>
 
 <p align="center">
-  <img width="78%" src="https://streak-stats.demolab.com?user=jatinpatil45&background=0D1117&border=30363D&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="Jatin Patil Contribution Streak" />
+  <img width="78%" src="https://streak-stats.demolab.com?user=jatinpatil45&timezone=Asia%2FKolkata&background=0D1117&border=30363D&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="Jatin Patil Contribution Streak" />
 </p>
 
 <p align="center">
@@ -181,7 +181,7 @@
 </p>
 
 <p align="center">
-  <sub><i>Auto-generated daily from the <code>output</code> branch of <a href="https://github.com/jatinpatil45/jatinpatil45">jatinpatil45/jatinpatil45</a> via GitHub Actions.</i></sub>
+  <sub><i>Auto-updated every 4 hours from the <code>output</code> branch of <a href="https://github.com/jatinpatil45/jatinpatil45">jatinpatil45/jatinpatil45</a> via GitHub Actions.</i></sub>
 </p>
 
 <br/>

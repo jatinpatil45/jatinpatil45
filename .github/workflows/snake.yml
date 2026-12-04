@@ -2,7 +2,8 @@ name: Generate Contribution Visuals (Snake & 3D Graph)
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # Off-peak every 4 hours (avoids GitHub Actions midnight UTC 0 0 * * * drops)
+    - cron: "23 */4 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -24,6 +25,7 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: jatinpatil45
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-snake.svg?color_snake=%231F6FEB&color_dots=%23EBEDF0,%239BE9A8,%2340C463,%2330A14E,%23216E39
             dist/github-snake-dark.svg?color_snake=%2358A6FF&color_dots=%23161B22,%230E4429,%23006D32,%2326A641,%2339D353
