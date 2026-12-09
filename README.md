@@ -199,29 +199,27 @@
 <h2 align="center">Connect With Me</h2>
 
 <p align="center">
-  <i>Have an idea, a project, or want to collaborate? Feel free to reach out.</i>
+  <img width="100%" src="./assets/connect-header.svg" alt="Let's build something meaningful together — Available for Collaboration" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jatin-patil-b75146376">
-    <img src="./assets/badges/linkedin.svg" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/jatin.__.0.7">
-    <img src="./assets/badges/instagram.svg" alt="Instagram" />
+    <img width="49%" src="./assets/connect-linkedin.svg" alt="LinkedIn — in/jatin-patil-b75146376" />
   </a>
   &nbsp;
   <a href="mailto:jatinpatil2233@gmail.com">
-    <img src="./assets/badges/gmail.svg" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://jatinpatil45.vercel.app/">
-    <img src="./assets/badges/portfolio-live.svg" alt="Portfolio" />
+    <img width="49%" src="./assets/connect-gmail.svg" alt="Gmail — jatinpatil2233@gmail.com" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Open to learning, collaboration, and meaningful AI &amp; full-stack projects.</sub>
+  <a href="https://www.instagram.com/jatin.__.0.7">
+    <img width="49%" src="./assets/connect-instagram.svg" alt="Instagram — @jatin.__.0.7" />
+  </a>
+  &nbsp;
+  <a href="https://jatinpatil45.vercel.app/">
+    <img width="49%" src="./assets/connect-portfolio.svg" alt="Portfolio — jatinpatil45.vercel.app" />
+  </a>
 </p>
 
 <br/>
