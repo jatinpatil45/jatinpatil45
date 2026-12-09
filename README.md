@@ -12,22 +12,22 @@
 
 <p align="center">
   <a href="https://github.com/jatinpatil45">
-    <img src="https://img.shields.io/badge/GitHub-View%20Profile-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="GitHub Profile" />
+    <img src="./assets/badges/github-profile.svg" alt="GitHub Profile" />
   </a>
   &nbsp;
   <a href="https://jatinpatil45.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-1F6FEB?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="Portfolio Website" />
+    <img src="./assets/badges/portfolio-visit.svg" alt="Portfolio Website" />
   </a>
   &nbsp;
   <a href="https://github.com/jatinpatil45?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-Repositories-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="Explore Projects" />
+    <img src="./assets/badges/projects-repos.svg" alt="Explore Projects" />
   </a>
 </p>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -45,7 +45,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -63,7 +63,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -82,11 +82,11 @@
       </a>
       <br/><br/>
       <a href="https://github.com/jatinpatil45/ai-study-assistant">
-        <img src="https://img.shields.io/badge/Source-GitHub-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="AI Study Assistant GitHub" />
+        <img src="./assets/badges/source-github.svg" alt="AI Study Assistant GitHub" />
       </a>
       &nbsp;
       <a href="https://studymate-ai-nine-tau.vercel.app">
-        <img src="https://img.shields.io/badge/Demo-Live%20App-1F6FEB?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="AI Study Assistant Live Demo" />
+        <img src="./assets/badges/demo-live.svg" alt="AI Study Assistant Live Demo" />
       </a>
       <br/><br/>
     </td>
@@ -96,11 +96,11 @@
       </a>
       <br/><br/>
       <a href="https://github.com/jatinpatil45/Ai-Web-clone-builder">
-        <img src="https://img.shields.io/badge/Source-GitHub-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="AI Clone Builder GitHub" />
+        <img src="./assets/badges/source-github.svg" alt="AI Clone Builder GitHub" />
       </a>
       &nbsp;
       <a href="https://ai-clone-builder.vercel.app">
-        <img src="https://img.shields.io/badge/Demo-Live%20App-1F6FEB?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="AI Clone Builder Live Demo" />
+        <img src="./assets/badges/demo-live.svg" alt="AI Clone Builder Live Demo" />
       </a>
       <br/><br/>
     </td>
@@ -113,15 +113,15 @@
   </a>
   <br/><br/>
   <a href="https://github.com/jatinpatil45/my-portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Source%20Code-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="Portfolio Source Code" />
+    <img src="./assets/badges/portfolio-source.svg" alt="Portfolio Source Code" />
   </a>
   &nbsp;
   <a href="https://jatinpatil45.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-1F6FEB?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="Portfolio Live Site" />
+    <img src="./assets/badges/portfolio-live-site.svg" alt="Portfolio Live Site" />
   </a>
   &nbsp;
   <a href="https://github.com/jatinpatil45?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All%20Repositories-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="Explore All Repositories" />
+    <img src="./assets/badges/explore-repos.svg" alt="Explore All Repositories" />
   </a>
   <br/><br/>
   <sub><i>Also explored: <b>House Price Prediction</b> (machine learning property price prediction).</i></sub>
@@ -130,7 +130,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -161,7 +161,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -187,7 +187,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -204,19 +204,19 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jatin-patil-b75146376">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-21262D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0U2RURGMyI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&labelColor=0D1117" alt="LinkedIn" />
+    <img src="./assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/jatin.__.0.7">
-    <img src="https://img.shields.io/badge/Instagram-Follow-21262D?style=for-the-badge&logo=instagram&logoColor=E6EDF3&labelColor=0D1117" alt="Instagram" />
+    <img src="./assets/badges/instagram.svg" alt="Instagram" />
   </a>
   &nbsp;
   <a href="mailto:jatinpatil2233@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email-21262D?style=for-the-badge&logo=gmail&logoColor=E6EDF3&labelColor=0D1117" alt="Gmail" />
+    <img src="./assets/badges/gmail.svg" alt="Gmail" />
   </a>
   &nbsp;
   <a href="https://jatinpatil45.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Live-1F6FEB?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0D1117" alt="Portfolio" />
+    <img src="./assets/badges/portfolio-live.svg" alt="Portfolio" />
   </a>
 </p>
 
@@ -227,7 +227,7 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:30363D,100:0D1117&height=2&section=header" alt="Section divider" />
+  <img width="100%" src="./assets/divider.svg" alt="Section divider" />
 </div>
 
 <br/>
@@ -242,7 +242,7 @@
 
 <p align="center">
   <a href="https://github.com/jatinpatil45?tab=repositories">
-    <img src="https://img.shields.io/badge/Star%20My%20Repositories-GitHub-21262D?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1117" alt="Star My Repositories" />
+    <img src="./assets/badges/star-repos.svg" alt="Star My Repositories" />
   </a>
 </p>
 
